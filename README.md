@@ -58,8 +58,8 @@ The software uses a cooperative priority scheduler. The motor and line-control t
 
 These are configured scheduler periods; actual timing depends on task execution and cooperative scheduling. The line-control task passes its requests through shared `Cell` values. The garage, cup, loop, and finish modules are coordinated from the maneuver flow rather than being separate scheduled sensor tasks.
 
-**Task diagram:** *[Insert final task diagram here.]*  
-*Show task priorities, periods, hardware ownership, and the direction of shared wheel-speed and measurement values.*
+**Task diagram:**   
+<img width="527" height="415" alt="Screenshot 2026-12-17 at 8 27 23 PM" src="https://github.com/user-attachments/assets/9b3f07a2-a34b-42d8-9136-86a2616082ea" />
 
 ## Control system and implementation
 
@@ -82,9 +82,6 @@ self.right_setpoint.value = base + correction
 Each motor task updates its encoder and applies a discrete proportional-integral (PI) controller to its wheel-speed request. In the supplied configuration, the PI controller uses the observer's velocity estimate for feedback; the observer is updated using encoder position and the limited motor voltage. The requested voltage is bounded to the configured ±9 V range before conversion to motor effort.
 
 The PI implementation uses a **per-sample** integral gain: it accumulates the error sum without multiplying the sum by the elapsed time. Conditional integration prevents the sum from growing further in the direction of saturation. The configured starting wheel-controller gains are `Kp = 1.2` and `Ki_sample = 0.009`.
-
-**Control block diagram:** *[Insert final line-following and wheel-speed feedback diagram here.]*  
-*Show the path from sensor readings and centroid to wheel-speed requests, PI controllers, motors, encoders, and observer feedback.*
 
 ### Heading and distance
 
