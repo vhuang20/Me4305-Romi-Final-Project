@@ -43,8 +43,6 @@ Romi uses two independently driven wheels and a front-mounted reflectance array.
 
 <img width="1022" height="990" alt="image" src="https://github.com/user-attachments/assets/a90d6299-7f9d-47b9-8eed-f5eea4e31a0c" />
 
-*Existing wiring image retained from the project README. Confirm connections against the actual robot and the version of the code used for the run.*
-
 ## Task structure
 
 The software uses a cooperative priority scheduler. The motor and line-control tasks exchange shared values rather than directly commanding the same motor hardware from several places.
