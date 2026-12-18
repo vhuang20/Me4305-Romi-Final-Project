@@ -108,8 +108,8 @@ The configured angles and distances are tuned thresholds, not claims that each p
 
 The finish routine includes a wheel-difference trim during reverse. Its allowable trim depends on the configured wheel-speed limit; when the reverse request equals that limit, the available trim is zero. Timeouts and line-loss checks stop the run when a maneuver cannot complete under the code's conditions.
 
-**State-transition diagram:** *[Insert final state diagram here.]*  
-*Show each maneuver and the sensor or distance event that advances to the next state, including stop conditions.*
+**State-transition diagram:** \
+<img width="432" height="374" alt="Screenshot 2026-12-17 at 8 23 58 PM" src="https://github.com/user-attachments/assets/32756de9-0ce5-4844-96ed-f6ebc9f36724" />
 
 ## Testing, results, and limitations
 
