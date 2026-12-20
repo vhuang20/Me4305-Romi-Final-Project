@@ -115,7 +115,8 @@ Development testing established the lane change and the garage exit through the 
 Memory use was another constraint: MicroPython initially failed while loading the control code. The implementation was reorganized into smaller modules and the import order was adjusted. The front sensor offset also required a centering movement before the cup turn.
 
 **Demonstration runs:** \
-***Run 1*** https://youtube.com/shorts/CeJTdf4EjAE?is=WOTj5g6YLkkPkSiW \
-***Run 2*** https://youtube.com/shorts/bhAEzJwz2SM?is=fGTCpq8CAWiUhrur
+[Run 1](https://youtube.com/shorts/CeJTdf4EjAE?is=WOTj5g6YLkkPkSiW)
 \
-***Run 3*** https://youtube.com/shorts/DieJYqdgZIQ?is=YbeaDtB8NTF8cqzM 
+[Run 2](https://youtube.com/shorts/bhAEzJwz2SM?is=fGTCpq8CAWiUhrur)
+\
+[Run 3](https://youtube.com/shorts/DieJYqdgZIQ?is=YbeaDtB8NTF8cqzM) 
