@@ -8,6 +8,8 @@
 We built and programmed an autonomous differential-drive robot to navigate a time-trial course using line sensing, wheel encoders, an IMU, and bumper switches. Its control software combines continuous wheel-speed feedback with state-based maneuvers for the lane change, garage, cup, loop, and finish.
 
 <img width="1345" height="505" alt="Screenshot 2026-12-17 at 5 14 00 PM" src="https://github.com/user-attachments/assets/572453b6-002c-49d5-9b23-5d17ef1ce997" />
+<img width="394" height="394" alt="Screenshot 2026-12-20 at 2 32 14 AM" src="https://github.com/user-attachments/assets/92478160-89ab-45b3-8fc5-28053b44a836" />
+
 
 ## Contents
 
@@ -112,11 +114,8 @@ Development testing established the lane change and the garage exit through the 
 
 Memory use was another constraint: MicroPython initially failed while loading the control code. The implementation was reorganized into smaller modules and the import order was adjusted. The front sensor offset also required a centering movement before the cup turn.
 
-**Official run:** *[Add what Romi completed, the run time, and any penalties or remaining limitations.]*  
-**Additional evidence:** *[Insert relevant response plots or scheduler profiler snapshots and describe what each demonstrates.]*
-
-## Demonstration videos
-
-**Official run:** *[Insert video link or embed here; describe what Romi completed and what to watch for.]*
-
-**Additional trial:** *[Insert video link here, if available; describe what it shows about repeatability or a specific maneuver.]*
+**Demonstration runs:** \
+***Run 1*** https://youtube.com/shorts/CeJTdf4EjAE?is=WOTj5g6YLkkPkSiW \
+***Run 2*** https://youtube.com/shorts/bhAEzJwz2SM?is=fGTCpq8CAWiUhrur
+\
+***Run 3*** https://youtube.com/shorts/DieJYqdgZIQ?is=YbeaDtB8NTF8cqzM 
