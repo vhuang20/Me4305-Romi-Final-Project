@@ -58,4 +58,4 @@ First check wheel directions with the wheels lifted, then test on the track with
 
 ## Project page and results
 
-See `index.md` for the project write-up. The official demonstration result, figures, and video links can be added there when available.
+See `index.md` and website link for the project write-up. 
